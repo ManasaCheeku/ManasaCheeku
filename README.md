@@ -21,8 +21,7 @@ Building AI-powered solutions for Smart Cities, Healthcare, Education, and Intel
 - 🎓 Assistant Professor in Computer Science & Engineering
 - 🤖 Passionate about Cybersecurity and Networks 
 - 💻 Full Stack Developer (React + FastAPI)
-- 👁️ Computer Vision & Deep Learning Enthusiast
-- 🌍 Building AI solutions for Smart Cities, Education & Healthcare
+- 🌍 Building AI solutions
 - 🏆 Hackathon Participant & Researcher
 - 📚 Always learning new AI technologies
 
