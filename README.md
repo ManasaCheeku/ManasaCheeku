@@ -7,8 +7,7 @@ Assistant Professor
 </h3>
 
 <p align="center">
-Building AI-powered solutions for Smart Cities, Healthcare, Education, and Intelligent Automation.
-</p>
+Building AI-powered solutions</p>
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3500&pause=1200&color=00D9FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence;Machine+Learning;Computer+Vision;FastAPI+Developer;React+Developer;Python+Developer;Generative+AI;Open+Source+Enthusiast" />
@@ -78,7 +77,6 @@ Building AI-powered solutions for Smart Cities, Healthcare, Education, and Intel
 | 🌱 **GreenRewards AI** | Carbon Footprint Awareness & Sustainability Reward Platform |
 | 🧠 **Aura Student Wellness Tracker** | AI-powered Student Mental Wellness Assistant |
 | 🗳️ **Election Guide Assistant** | AI Assistant for Voter Awareness & Election Information |
-| 🍳 **Smart Cooking Assistant** | AI Meal Planner with Allergy & Diet Recommendation System |
 
 ---
 
